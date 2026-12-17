@@ -1,9 +1,9 @@
 {
-  "cruscotto": "2026.10.06.2",
-  "app": "2026.09.30.1",
+  "cruscotto": "2026.12.17.1",
+  "app": "2026.09.29.1",
   "note": [
-    "Backup e privacy: ripristino da un backup scaricato, con l'anteprima di cosa contiene e la conferma prima di sostituire i dati",
-    "Scheda mezzo: per ogni mezzo e il suo autista costo al quintale, saturazione, uscite, confronto con la filiale e scadenze, con PDF per gli incontri con i vettori",
-    "Piano giri: ogni autista guida sempre il suo mezzo; il Jolly parte con il suo autista anche quando sostituisce il mezzo di zona"
+    "Versioni allineate: l'app dei telefoni è la 09.29.1 (la 09.30.1 non è mai uscita), quindi sparisce l'avviso di una versione nuova che non c'era",
+    "Online: due computer sugli stessi dati. Ogni salvataggio ha un numero e una firma; se nel frattempo un altro computer ha salvato compare un avviso e si sceglie cosa tenere, invece di sovrascrivere",
+    "Cartella dati: ogni PC salva nella sua sottocartella (con il nome del PC), cosi' due PC sulla stessa cartella condivisa non si sovrascrivono"
   ]
 }
